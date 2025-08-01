@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Love Anime</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Love Anime</h1>
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#anime-list">Anime List</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>Welcome to Love Anime</h2>
+            <p>Your ultimate destination for discovering and enjoying anime series.</p>
+        </section>
+
+        <section id="anime-list" class="hidden">
+            <h2>Anime List</h2>
+            <div id="anime-container">
+                <!-- Anime items will be dynamically inserted here -->
+            </div>
+        </section>
+
+        <section id="anime-detail" class="hidden">
+            <button id="back-to-list">← Back to List</button>
+            <h2 id="detail-title"></h2>
+            <img id="detail-image" src="" alt="" />
+            <p id="detail-description"></p>
+            <h3>Episodes</h3>
+            <ul id="episode-list">
+                <!-- Episodes will be dynamically inserted here -->
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Love Anime. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
